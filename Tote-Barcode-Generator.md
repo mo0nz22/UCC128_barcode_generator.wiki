@@ -8,8 +8,7 @@
     To build it in executable application run: "pyinstaller C:\path_to_the_file\alpha_0_2.py"
 
 ###How to Use:###
-   **Instruction for running an executable file:**
-    Run the program by double-clicking on the executable file.
+    Run the program.
     Application will welcome you and ask for required data:
       - Start Tote number - Type the number and press Enter.
       - End Tote number - Type the number and press Enter.
